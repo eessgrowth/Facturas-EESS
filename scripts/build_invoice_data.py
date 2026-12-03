@@ -266,6 +266,7 @@ MANUAL_CAMPAIGN_PROJECT_OVERRIDES = {
     normalize_key("Socovesa Santiago | Max. Rend. | Las Pataguas"): ("Lampa", "Las Pataguas"),
     normalize_key("Sur | Max. Rend. | Por Proyecto | Temuco | Mirador De La Frontera"): ("Temuco", "Mirador de la Frontera"),
     normalize_key("Hacienda Los Batros"): ("Concepción", "Hacienda Los Batros"),
+    normalize_key("Sur | AO S | Por Ciudad | Concepcion"): ("Concepción", "Hacienda Los Batros"),
     normalize_key("Santiago | Demand Gen | Insigne"): ("Macul", "Insigne"),
     normalize_key("Santiago | MR | Hub"): ("Providencia", "Almagro Hub"),
     normalize_key("Santiago | Max. Rend. | Por Proyecto | Macul | Coipue"): ("Macul", "Coipue"),
