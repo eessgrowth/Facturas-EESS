@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:49:50Z",
+  "generatedAt": "2026-12-03T13:52:11Z",
   "currency": "CLP",
   "invoices": [
     {
@@ -1103315,6 +1103315,142 @@
       "month": "2026-11",
       "platform": "Google Ads",
       "brand": "Socovesa",
+      "campaignName": "Sur | Demand Gen | Hacienda Los Batros",
+      "amount": 544594,
+      "paymentDate": "2026-11-30",
+      "paymentReference": "",
+      "chargeCode": "",
+      "chargeAmountOriginal": null,
+      "chargeAmountUsd": null,
+      "chargeAmountValidation": "Sin match",
+      "chargeTcAmount": null,
+      "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+      "comuna": "ConcepciÃ³n",
+      "project": "Hacienda Los Batros",
+      "pepCode": "I-SUR-2365",
+      "referenceId": "5772431225",
+      "referenceType": "invoiceNumber",
+      "mappingBrand": "Manual",
+      "splitAssignments": [
+        {
+          "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+          "comuna": "ConcepciÃ³n",
+          "project": "Hacienda Los Batros",
+          "pepCode": "I-SUR-2365",
+          "amount": 544594
+        }
+      ],
+      "splitCount": 1,
+      "matched": true
+    },
+    {
+      "invoiceId": "5772431225",
+      "invoiceDate": "2026-11-30",
+      "month": "2026-11",
+      "platform": "Google Ads",
+      "brand": "Socovesa",
+      "campaignName": "Sur | Demand Gen | Hacienda Los Batros",
+      "amount": 47622,
+      "paymentDate": "2026-11-30",
+      "paymentReference": "",
+      "chargeCode": "",
+      "chargeAmountOriginal": null,
+      "chargeAmountUsd": null,
+      "chargeAmountValidation": "Sin match",
+      "chargeTcAmount": null,
+      "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+      "comuna": "ConcepciÃ³n",
+      "project": "Hacienda Los Batros",
+      "pepCode": "I-SUR-2365",
+      "referenceId": "5772431225",
+      "referenceType": "invoiceNumber",
+      "mappingBrand": "Manual",
+      "splitAssignments": [
+        {
+          "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+          "comuna": "ConcepciÃ³n",
+          "project": "Hacienda Los Batros",
+          "pepCode": "I-SUR-2365",
+          "amount": 47622
+        }
+      ],
+      "splitCount": 1,
+      "matched": true
+    },
+    {
+      "invoiceId": "5772431225",
+      "invoiceDate": "2026-11-30",
+      "month": "2026-11",
+      "platform": "Google Ads",
+      "brand": "Socovesa",
+      "campaignName": "Sur | Max. Rend. | Por Proyecto | Concepcion | Hacienda Los Batros",
+      "amount": 564273,
+      "paymentDate": "2026-11-30",
+      "paymentReference": "",
+      "chargeCode": "",
+      "chargeAmountOriginal": null,
+      "chargeAmountUsd": null,
+      "chargeAmountValidation": "Sin match",
+      "chargeTcAmount": null,
+      "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+      "comuna": "ConcepciÃ³n",
+      "project": "Hacienda Los Batros",
+      "pepCode": "I-SUR-2365",
+      "referenceId": "5772431225",
+      "referenceType": "invoiceNumber",
+      "mappingBrand": "Manual",
+      "splitAssignments": [
+        {
+          "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+          "comuna": "ConcepciÃ³n",
+          "project": "Hacienda Los Batros",
+          "pepCode": "I-SUR-2365",
+          "amount": 564273
+        }
+      ],
+      "splitCount": 1,
+      "matched": true
+    },
+    {
+      "invoiceId": "5772431225",
+      "invoiceDate": "2026-11-30",
+      "month": "2026-11",
+      "platform": "Google Ads",
+      "brand": "Socovesa",
+      "campaignName": "Sur | Max. Rend. | Por Proyecto | Concepcion | Hacienda Los Batros",
+      "amount": 235900,
+      "paymentDate": "2026-11-30",
+      "paymentReference": "",
+      "chargeCode": "",
+      "chargeAmountOriginal": null,
+      "chargeAmountUsd": null,
+      "chargeAmountValidation": "Sin match",
+      "chargeTcAmount": null,
+      "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+      "comuna": "ConcepciÃ³n",
+      "project": "Hacienda Los Batros",
+      "pepCode": "I-SUR-2365",
+      "referenceId": "5772431225",
+      "referenceType": "invoiceNumber",
+      "mappingBrand": "Manual",
+      "splitAssignments": [
+        {
+          "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+          "comuna": "ConcepciÃ³n",
+          "project": "Hacienda Los Batros",
+          "pepCode": "I-SUR-2365",
+          "amount": 235900
+        }
+      ],
+      "splitCount": 1,
+      "matched": true
+    },
+    {
+      "invoiceId": "5772431225",
+      "invoiceDate": "2026-11-30",
+      "month": "2026-11",
+      "platform": "Google Ads",
+      "brand": "Socovesa",
       "campaignName": "Sur | AO S | Por Ciudad | Concepcion",
       "amount": 828467,
       "paymentDate": "2026-11-30",
@@ -1103338,142 +1103474,6 @@
           "project": "Sin asignar",
           "pepCode": "",
           "amount": 828467
-        }
-      ],
-      "splitCount": 1,
-      "matched": false
-    },
-    {
-      "invoiceId": "5772431225",
-      "invoiceDate": "2026-11-30",
-      "month": "2026-11",
-      "platform": "Google Ads",
-      "brand": "Socovesa",
-      "campaignName": "Sur | Demand Gen | Hacienda Los Batros",
-      "amount": 544594,
-      "paymentDate": "2026-11-30",
-      "paymentReference": "",
-      "chargeCode": "",
-      "chargeAmountOriginal": null,
-      "chargeAmountUsd": null,
-      "chargeAmountValidation": "Sin match",
-      "chargeTcAmount": null,
-      "legalEntity": "Sin asignar",
-      "comuna": "Sin asignar",
-      "project": "Sin asignar",
-      "pepCode": "",
-      "referenceId": "5772431225",
-      "referenceType": "invoiceNumber",
-      "mappingBrand": "",
-      "splitAssignments": [
-        {
-          "legalEntity": "Sin asignar",
-          "comuna": "Sin asignar",
-          "project": "Sin asignar",
-          "pepCode": "",
-          "amount": 544594
-        }
-      ],
-      "splitCount": 1,
-      "matched": false
-    },
-    {
-      "invoiceId": "5772431225",
-      "invoiceDate": "2026-11-30",
-      "month": "2026-11",
-      "platform": "Google Ads",
-      "brand": "Socovesa",
-      "campaignName": "Sur | Demand Gen | Hacienda Los Batros",
-      "amount": 47622,
-      "paymentDate": "2026-11-30",
-      "paymentReference": "",
-      "chargeCode": "",
-      "chargeAmountOriginal": null,
-      "chargeAmountUsd": null,
-      "chargeAmountValidation": "Sin match",
-      "chargeTcAmount": null,
-      "legalEntity": "Sin asignar",
-      "comuna": "Sin asignar",
-      "project": "Sin asignar",
-      "pepCode": "",
-      "referenceId": "5772431225",
-      "referenceType": "invoiceNumber",
-      "mappingBrand": "",
-      "splitAssignments": [
-        {
-          "legalEntity": "Sin asignar",
-          "comuna": "Sin asignar",
-          "project": "Sin asignar",
-          "pepCode": "",
-          "amount": 47622
-        }
-      ],
-      "splitCount": 1,
-      "matched": false
-    },
-    {
-      "invoiceId": "5772431225",
-      "invoiceDate": "2026-11-30",
-      "month": "2026-11",
-      "platform": "Google Ads",
-      "brand": "Socovesa",
-      "campaignName": "Sur | Max. Rend. | Por Proyecto | Concepcion | Hacienda Los Batros",
-      "amount": 564273,
-      "paymentDate": "2026-11-30",
-      "paymentReference": "",
-      "chargeCode": "",
-      "chargeAmountOriginal": null,
-      "chargeAmountUsd": null,
-      "chargeAmountValidation": "Sin match",
-      "chargeTcAmount": null,
-      "legalEntity": "Sin asignar",
-      "comuna": "Sin asignar",
-      "project": "Sin asignar",
-      "pepCode": "",
-      "referenceId": "5772431225",
-      "referenceType": "invoiceNumber",
-      "mappingBrand": "",
-      "splitAssignments": [
-        {
-          "legalEntity": "Sin asignar",
-          "comuna": "Sin asignar",
-          "project": "Sin asignar",
-          "pepCode": "",
-          "amount": 564273
-        }
-      ],
-      "splitCount": 1,
-      "matched": false
-    },
-    {
-      "invoiceId": "5772431225",
-      "invoiceDate": "2026-11-30",
-      "month": "2026-11",
-      "platform": "Google Ads",
-      "brand": "Socovesa",
-      "campaignName": "Sur | Max. Rend. | Por Proyecto | Concepcion | Hacienda Los Batros",
-      "amount": 235900,
-      "paymentDate": "2026-11-30",
-      "paymentReference": "",
-      "chargeCode": "",
-      "chargeAmountOriginal": null,
-      "chargeAmountUsd": null,
-      "chargeAmountValidation": "Sin match",
-      "chargeTcAmount": null,
-      "legalEntity": "Sin asignar",
-      "comuna": "Sin asignar",
-      "project": "Sin asignar",
-      "pepCode": "",
-      "referenceId": "5772431225",
-      "referenceType": "invoiceNumber",
-      "mappingBrand": "",
-      "splitAssignments": [
-        {
-          "legalEntity": "Sin asignar",
-          "comuna": "Sin asignar",
-          "project": "Sin asignar",
-          "pepCode": "",
-          "amount": 235900
         }
       ],
       "splitCount": 1,
@@ -1106628,24 +1106628,24 @@
       "chargeAmountUsd": null,
       "chargeAmountValidation": "No aplica",
       "chargeTcAmount": null,
-      "legalEntity": "Sin asignar",
-      "comuna": "Sin asignar",
-      "project": "Sin asignar",
-      "pepCode": "",
+      "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+      "comuna": "ConcepciÃ³n",
+      "project": "Hacienda Los Batros",
+      "pepCode": "I-SUR-2365",
       "referenceId": "257381755",
       "referenceType": "transactionId",
-      "mappingBrand": "",
+      "mappingBrand": "Manual",
       "splitAssignments": [
         {
-          "legalEntity": "Sin asignar",
-          "comuna": "Sin asignar",
-          "project": "Sin asignar",
-          "pepCode": "",
+          "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+          "comuna": "ConcepciÃ³n",
+          "project": "Hacienda Los Batros",
+          "pepCode": "I-SUR-2365",
           "amount": 985390
         }
       ],
       "splitCount": 1,
-      "matched": false
+      "matched": true
     },
     {
       "invoiceId": "257381755",
@@ -1106662,24 +1106662,24 @@
       "chargeAmountUsd": null,
       "chargeAmountValidation": "No aplica",
       "chargeTcAmount": null,
-      "legalEntity": "Sin asignar",
-      "comuna": "Sin asignar",
-      "project": "Sin asignar",
-      "pepCode": "",
+      "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+      "comuna": "ConcepciÃ³n",
+      "project": "Hacienda Los Batros",
+      "pepCode": "I-SUR-2365",
       "referenceId": "257381755",
       "referenceType": "transactionId",
-      "mappingBrand": "",
+      "mappingBrand": "Manual",
       "splitAssignments": [
         {
-          "legalEntity": "Sin asignar",
-          "comuna": "Sin asignar",
-          "project": "Sin asignar",
-          "pepCode": "",
+          "legalEntity": "SOCIEDAD COMERCIALIZADORA DEL SUR TEMUCO S.A.",
+          "comuna": "ConcepciÃ³n",
+          "project": "Hacienda Los Batros",
+          "pepCode": "I-SUR-2365",
           "amount": 784986
         }
       ],
       "splitCount": 1,
-      "matched": false
+      "matched": true
     },
     {
       "invoiceId": "257381755",
